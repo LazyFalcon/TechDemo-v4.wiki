@@ -1,1 +1,1 @@
-Description how stuff here works. For future me.
+Documentation for future me how stuff here works. 

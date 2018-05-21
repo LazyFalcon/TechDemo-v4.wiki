@@ -21,29 +21,29 @@ Mouse/joypad callbacks provides adequate values.
 * forwardAction should not be overused, originally created to provide UI more contextual behaviours, like handling 'esc' in specific states. 
 
 ### Named keys, i think that I don't to explain them:  
-"space"  
-"esc"  
-"enter"  
-"tab"  
-"backspace"  
-"insert"  
-"delete"  
-"right", "left", "down", "up"  
-"pageUp", "pageDown"  
-"home", "end"  
-"capsLock"  
-"scrollLock"  
-"printScreen"  
-"pause"  
-"f1"-"f12"  
-"menu"  
-"shift","ctrl","alt","super"  
-"scrollUp", "scrollDown"  
-"LMB", "MMB", "RMB"  
-"minus"  
-"LT", "RT"  
-"MousePosition"  
-"MouseMove"  
+space  
+esc  
+enter  
+tab  
+backspace  
+insert  
+delete  
+right, left, down, up  
+pageUp, pageDown  
+home, end  
+capsLock  
+scrollLock  
+printScreen  
+pause  
+f1-f12  
+menu  
+shift,ctrl,alt,super  
+scrollUp, scrollDown  
+LMB, MMB, RMB  
+minus  
+LT, RT  
+MousePosition  
+MouseMove  
 
 ### Future
 * Support for controller will be added

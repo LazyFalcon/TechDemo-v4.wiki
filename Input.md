@@ -19,7 +19,8 @@ Mouse/joypad callbacks provides adequate values.
 * When binding with modifier key will not be found, version without modifier will be executed, just in case of accidental press.
 * Modifier keys can be used also as regular keys, just do not define key.
 * forwardAction should not be overused, originally created to provide UI more contextual behaviours, like handling 'esc' in specific states. 
-* Only one modifier key at once is supported  
+* Multiple modiefer kesy are supported  
+
 
 ### Named keys, i think that I don't to explain them:  
 space  

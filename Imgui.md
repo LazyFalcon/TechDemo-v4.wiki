@@ -14,7 +14,7 @@ UI class is responsible for maintain input states, initial Panel, etc.
 ## Panel
 
 Panel is an object that can contain other objects(Panels and items). It has 
-
+Default size is full parent size, it's get for sizes which value is zero.
 
 
 

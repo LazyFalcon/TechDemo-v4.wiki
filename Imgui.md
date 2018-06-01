@@ -27,4 +27,4 @@ Default size is full parent size, it's get for sizes which value is zero.
 
 
 ## Styler
-
+Default color, shape, decoration for items and panels. Can exists in many implementations.
